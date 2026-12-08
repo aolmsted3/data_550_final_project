@@ -1,4 +1,4 @@
-FROM rocker/tidyverse:4.5.1 as base
+FROM rocker/tidyverse:4.6.1 as base
 
 RUN mkdir /home/rstudio/project
 WORKDIR /home/rstudio/project
@@ -16,7 +16,7 @@ RUN Rscript -e "renv::restore(prompt = FALSE)"
 
 ###### DO NOT EDIT STAGE 1 BUILD LINES ABOVE ######
 
-FROM rocker/tidyverse:4.5.1
+FROM rocker/tidyverse:4.6.1
 
 RUN mkdir /home/rstudio/project
 
