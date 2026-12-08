@@ -1,8 +1,3 @@
-#! Restore packing envrionment for project
-.PHONY: install
-install:
-	Rscript -e "renv::restore(prompt = FALSE)"
-
 #! Build Report
 efgh_report.html: code/03_render_report.R raw_data/sim_data.rds \
   output/table_one.rds output/predicted_diarrhea_probability.png
@@ -20,4 +15,9 @@ output/predicted_diarrhea_probability.png: code/02_make_figure.R \
 #! Clean rule
 .PHONY: clean
 clean:
-	rm output/*
+	rm final_report/* output/* 
+	
+#! Restore packing environment for project
+.PHONY: install
+install:
+	Rscript -e "renv::restore(prompt = FALSE)"

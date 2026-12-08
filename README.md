@@ -1,20 +1,20 @@
-# DATA 550 Final Project: Analysis of Simulated EFGH Data
+# DATA 550 Final Project Description
+## Allison Olmsted
 
-## Overview
+This repository contains code to conduct analyses for the Enterics for Global Health (EFGH) multi-country surveillance study.
 
-This Github repository contains all code for the final project analysis. Dependencies are listed in renv.lock.
+The repository has been broken into the following subfolders:
 
-## File structure
+- `raw_data/` contains the simulated EFGH dataset.
 
-The repository contains the following subfolders:
+- `code/` contains all necessary scripts to create the tables, figures, and models.
+	- `01_make_table1.R` is run first to create relevant tables describing the dataset. 
+	- `02_make_figure.R` is run second to create the figure for adjusted probability of diarrhea.
+	- `03_render_report.R` is run third to render the report.
+	
+- `output/` contains all relevant output produced from the R scripts to be knit into the final report.
 
-Raw_data: contains a simulated version of the Enterics for Global Health (EFGH) dataset.
 
-Code: includes R scripts to generate the table and figure required for report rendering.
-
-Output: contains outputted files from R scripts (i.e., table and figure).
-
-Renv: contains files for package management.
 
 ## Rendering report
 
