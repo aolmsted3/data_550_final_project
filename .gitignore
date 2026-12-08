@@ -3,4 +3,6 @@
 output/*
 !output/.gitkeep
 *.html
+final_report/*
+!final_report/.gitkeep
 
